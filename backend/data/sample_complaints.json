@@ -1,0 +1,247 @@
+[
+ {
+  "product": "Urban Runner Shoes",
+  "text": "The sole started peeling off after just two months of use.",
+  "category": "Product Quality",
+  "root_cause": "Sole detaches within months",
+  "created_at": "2026-10-01"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "Sole came apart on my second week of jogging. Very poor glue.",
+  "category": "Product Quality",
+  "root_cause": "Sole detaches within months",
+  "created_at": "2026-11-08"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "Bought for 3000 rupees and the sole is already falling off.",
+  "category": "Product Quality",
+  "root_cause": "Sole detaches within months",
+  "created_at": "2026-12-15"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "The bottom of the shoe separated. Quality has clearly dropped since last year.",
+  "category": "Product Quality",
+  "root_cause": "Sole detaches within months",
+  "created_at": "2026-10-22"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "Sole peeling at the toe after light use.",
+  "category": "Product Quality",
+  "root_cause": "Sole detaches within months",
+  "created_at": "2026-11-02"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "Stitching on the side came loose in a month.",
+  "category": "Product Quality",
+  "root_cause": "Weak stitching",
+  "created_at": "2026-12-09"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "Threads are coming out near the heel already.",
+  "category": "Product Quality",
+  "root_cause": "Weak stitching",
+  "created_at": "2026-07-16"
+ },
+ {
+  "product": "Classic Leather Wallet",
+  "text": "The leather feels cheap and cracked within weeks.",
+  "category": "Product Quality",
+  "root_cause": "Low-grade material",
+  "created_at": "2026-08-23"
+ },
+ {
+  "product": "Classic Leather Wallet",
+  "text": "Colour faded and edges are fraying. Not real leather I think.",
+  "category": "Product Quality",
+  "root_cause": "Low-grade material",
+  "created_at": "2026-09-03"
+ },
+ {
+  "product": "Steel Water Bottle",
+  "text": "Lid leaks every time I put it in my bag.",
+  "category": "Product Quality",
+  "root_cause": "Faulty lid seal",
+  "created_at": "2026-10-10"
+ },
+ {
+  "product": "Steel Water Bottle",
+  "text": "The rubber ring in the lid is loose and water drips out.",
+  "category": "Product Quality",
+  "root_cause": "Faulty lid seal",
+  "created_at": "2026-11-17"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "Order was supposed to arrive in 3 days, took 11.",
+  "category": "Delivery",
+  "root_cause": "Courier delays",
+  "created_at": "2026-12-24"
+ },
+ {
+  "product": "Classic Leather Wallet",
+  "text": "Package arrived a week late with no update.",
+  "category": "Delivery",
+  "root_cause": "Courier delays",
+  "created_at": "2026-07-04"
+ },
+ {
+  "product": "Steel Water Bottle",
+  "text": "Tracking said delivered but I never got it.",
+  "category": "Delivery",
+  "root_cause": "Courier delays",
+  "created_at": "2026-08-11"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "Box was crushed and the shoes were scuffed on arrival.",
+  "category": "Delivery",
+  "root_cause": "Poor packaging",
+  "created_at": "2026-09-18"
+ },
+ {
+  "product": "Steel Water Bottle",
+  "text": "The bottle arrived dented because there was no padding.",
+  "category": "Delivery",
+  "root_cause": "Poor packaging",
+  "created_at": "2026-10-25"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "Delivery partner never called, marked me as unavailable.",
+  "category": "Delivery",
+  "root_cause": "Courier delays",
+  "created_at": "2026-11-05"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "Checkout page froze after I entered my card details.",
+  "category": "Website/App",
+  "root_cause": "Payment fails at checkout",
+  "created_at": "2026-12-12"
+ },
+ {
+  "product": "Classic Leather Wallet",
+  "text": "Payment failed twice but money was deducted.",
+  "category": "Website/App",
+  "root_cause": "Payment fails at checkout",
+  "created_at": "2026-07-19"
+ },
+ {
+  "product": "Steel Water Bottle",
+  "text": "Could not complete payment on mobile, kept getting an error.",
+  "category": "Website/App",
+  "root_cause": "Payment fails at checkout",
+  "created_at": "2026-08-26"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "The app crashes when I open my order history.",
+  "category": "Website/App",
+  "root_cause": "App crashes on order history",
+  "created_at": "2026-09-06"
+ },
+ {
+  "product": "Classic Leather Wallet",
+  "text": "Search never shows the colour I filtered for.",
+  "category": "Website/App",
+  "root_cause": "Search filters broken",
+  "created_at": "2026-10-13"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "Price went up 20 percent right after I added to cart.",
+  "category": "Pricing",
+  "root_cause": "Price changes at cart",
+  "created_at": "2026-11-20"
+ },
+ {
+  "product": "Steel Water Bottle",
+  "text": "Cheaper on another website for the same bottle.",
+  "category": "Pricing",
+  "root_cause": "Higher than competitors",
+  "created_at": "2026-12-27"
+ },
+ {
+  "product": "Classic Leather Wallet",
+  "text": "Shipping fee is too high for such a small item.",
+  "category": "Pricing",
+  "root_cause": "High shipping fee",
+  "created_at": "2026-07-07"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "Asked for a refund 3 weeks ago and still nothing.",
+  "category": "Customer Support",
+  "root_cause": "Slow refund processing",
+  "created_at": "2026-08-14"
+ },
+ {
+  "product": "Classic Leather Wallet",
+  "text": "Refund promised in 5 days, it has been 15.",
+  "category": "Customer Support",
+  "root_cause": "Slow refund processing",
+  "created_at": "2026-09-21"
+ },
+ {
+  "product": "Steel Water Bottle",
+  "text": "Support takes days to reply to my emails.",
+  "category": "Customer Support",
+  "root_cause": "Slow support replies",
+  "created_at": "2026-10-01"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "Chat support just sends copy-paste answers.",
+  "category": "Customer Support",
+  "root_cause": "Slow support replies",
+  "created_at": "2026-11-08"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "I ordered my usual size 9 and it was way too small.",
+  "category": "Sizing",
+  "root_cause": "Size chart inaccurate",
+  "created_at": "2026-12-15"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "Size guide says 10 but they fit like an 8.",
+  "category": "Sizing",
+  "root_cause": "Size chart inaccurate",
+  "created_at": "2026-07-22"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "Runs very narrow, nothing like the size chart says.",
+  "category": "Sizing",
+  "root_cause": "Size chart inaccurate",
+  "created_at": "2026-08-02"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "Had to return because the fit was far smaller than listed.",
+  "category": "Sizing",
+  "root_cause": "Size chart inaccurate",
+  "created_at": "2026-09-09"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "Sole is already coming off, and it was a gift!",
+  "category": "Product Quality",
+  "root_cause": "Sole detaches within months",
+  "created_at": "2026-10-16"
+ },
+ {
+  "product": "Urban Runner Shoes",
+  "text": "Third pair in a row with a peeling sole. What changed?",
+  "category": "Product Quality",
+  "root_cause": "Sole detaches within months",
+  "created_at": "2026-11-23"
+ }
+]

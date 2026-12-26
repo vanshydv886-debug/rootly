@@ -1,0 +1,17 @@
+# Render Blueprint: deploys the backend on Render's free tier.
+services:
+  - type: web
+    name: rootly-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false            # paste in the Render dashboard
+      - key: ALLOWED_ORIGINS
+        sync: false            # your Vercel URL, e.g. https://rootly.vercel.app
+      - key: JWT_SECRET
+        generateValue: true    # Render creates a random secret
