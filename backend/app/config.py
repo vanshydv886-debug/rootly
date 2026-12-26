@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
-GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 LLM_BASE_URL = "https://api.groq.com/openai/v1"  # Groq speaks the OpenAI API format
 JWT_SECRET = os.getenv("JWT_SECRET", "dev-secret-change-me")
 DB_PATH = os.getenv("DB_PATH", "data/app.db")

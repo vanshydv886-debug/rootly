@@ -112,7 +112,7 @@ Notes: Render's free tier sleeps when idle (first request can take ~30-60s) and 
 | Variable | Where | Purpose |
 |---|---|---|
 | `GROQ_API_KEY` | backend | LLM access (required for AI features) |
-| `GROQ_MODEL` | backend | default `llama-3.3-70b-versatile` |
+| `GROQ_MODEL` | backend | default `openai/gpt-oss-120b` |
 | `JWT_SECRET` | backend | signs login tokens |
 | `ALLOWED_ORIGINS` | backend | frontend URL(s) allowed by CORS |
 | `VITE_API_URL` | frontend | backend URL (default `http://localhost:8000`) |
